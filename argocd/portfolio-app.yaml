@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/<your-username>/argo-k8s.git
+    repoURL: https://github.com/syedasif27/argo-k8s.git
     targetRevision: main
     path: portfolio
   destination:
