@@ -9,6 +9,8 @@ spec:
     repoURL: https://github.com/syedasif27/argo-k8s.git
     targetRevision: main
     path: portfolio
+    directory:
+      recurse: true
   destination:
     server: https://kubernetes.default.svc
     namespace: portfolio
