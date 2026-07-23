@@ -4,11 +4,15 @@ metadata:
   name: portfolio-ingress
   namespace: portfolio
   annotations:
-    nginx.ingress.kubernetes.io/rewrite-target: /
+    cert-manager.io/cluster-issuer: letsencrypt-prod
 spec:
   ingressClassName: nginx
+  tls:
+    - hosts:
+        - k8s.syedasif27.online
+      secretName: portfolio-tls
   rules:
-    - host: portfolio.local
+    - host: k8s.syedasif27.online
       http:
         paths:
           - path: /api
