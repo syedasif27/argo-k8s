@@ -1,2 +1,4 @@
 .env*
 portfolio/api/secret.yaml
+doc*
+portfolio/web/service1.yaml
