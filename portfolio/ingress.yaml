@@ -9,10 +9,10 @@ spec:
   ingressClassName: nginx
   tls:
     - hosts:
-        - k8s.syedasif27.online
+        - web.syedasif27.online
       secretName: portfolio-tls
   rules:
-    - host: k8s.syedasif27.online
+    - host: web.syedasif27.online
       http:
         paths:
           - path: /api
